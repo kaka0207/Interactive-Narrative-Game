@@ -1,0 +1,31 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+.env*
+data/
+
+# Local models, caches, and embedded tool runtimes
+hf_cache/
+hf_cache_unsloth/
+npm_cache/
+unsloth_studio/
+
+# Generated Python and training artifacts
+__pycache__/
+*.py[cod]
+train_gemma4/run.log
+train_gemma4/checkpoints/
+train_gemma4/outputs/
+
+# Local model weights and exports
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Local agent/tool metadata
+.agents/
+.codex/

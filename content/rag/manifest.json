@@ -1,0 +1,42 @@
+{
+  "sourceFile": "979_鼠疫_【法】阿尔贝·加缪 (【法】阿尔贝·加缪) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+  "builtAt": "2026-07-14T14:35:50.163382+00:00",
+  "parts": [
+    {
+      "id": "part-1",
+      "title": "第1部",
+      "source": "EPUB/xhtml/Section0005.xhtml",
+      "characters": 29822,
+      "chunks": 42
+    },
+    {
+      "id": "part-2",
+      "title": "第2部",
+      "source": "EPUB/xhtml/Section0001.xhtml",
+      "characters": 48543,
+      "chunks": 68
+    },
+    {
+      "id": "part-3",
+      "title": "第3部",
+      "source": "EPUB/xhtml/Section0002.xhtml",
+      "characters": 9894,
+      "chunks": 14
+    },
+    {
+      "id": "part-4",
+      "title": "第4部",
+      "source": "EPUB/xhtml/Section0003.xhtml",
+      "characters": 41081,
+      "chunks": 57
+    },
+    {
+      "id": "part-5",
+      "title": "第5部",
+      "source": "EPUB/xhtml/Section0004.xhtml",
+      "characters": 21223,
+      "chunks": 30
+    }
+  ],
+  "totalChunks": 211
+}

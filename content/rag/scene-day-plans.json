@@ -1,0 +1,2811 @@
+[
+  {
+    "day": 1,
+    "partId": "part-1",
+    "sceneId": "p1-rats",
+    "sceneIds": [
+      "p1-rats"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-1-000",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 0
+      },
+      {
+        "chunkId": "part-1-001",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 1
+      },
+      {
+        "chunkId": "part-1-002",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 2
+      },
+      {
+        "chunkId": "part-1-003",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 3
+      },
+      {
+        "chunkId": "part-1-004",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 4
+      },
+      {
+        "chunkId": "part-1-005",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 5
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "grand"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 2,
+    "partId": "part-1",
+    "sceneId": "p1-report",
+    "sceneIds": [
+      "p1-report"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-1-006",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 6
+      },
+      {
+        "chunkId": "part-1-007",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 7
+      },
+      {
+        "chunkId": "part-1-008",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 8
+      },
+      {
+        "chunkId": "part-1-009",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 9
+      },
+      {
+        "chunkId": "part-1-010",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 10
+      },
+      {
+        "chunkId": "part-1-011",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 11
+      },
+      {
+        "chunkId": "part-1-005",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 5
+      }
+    ],
+    "npcIds": [
+      "grand"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 3,
+    "partId": "part-1",
+    "sceneId": "p1-street-rounds",
+    "sceneIds": [
+      "p1-street-rounds"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-1-012",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 12
+      },
+      {
+        "chunkId": "part-1-013",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 13
+      },
+      {
+        "chunkId": "part-1-014",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 14
+      },
+      {
+        "chunkId": "part-1-015",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 15
+      },
+      {
+        "chunkId": "part-1-016",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 16
+      },
+      {
+        "chunkId": "part-1-017",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 17
+      },
+      {
+        "chunkId": "part-1-006",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 6
+      }
+    ],
+    "npcIds": [
+      "grand",
+      "rieux"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 4,
+    "partId": "part-1",
+    "sceneId": "p1-clinic",
+    "sceneIds": [
+      "p1-clinic"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-1-018",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 18
+      },
+      {
+        "chunkId": "part-1-019",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 19
+      },
+      {
+        "chunkId": "part-1-020",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 20
+      },
+      {
+        "chunkId": "part-1-021",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 21
+      },
+      {
+        "chunkId": "part-1-022",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 22
+      },
+      {
+        "chunkId": "part-1-023",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 23
+      },
+      {
+        "chunkId": "part-1-013",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 13
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "castel"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 5,
+    "partId": "part-1",
+    "sceneId": "p1-fever",
+    "sceneIds": [
+      "p1-fever"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-1-024",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 24
+      },
+      {
+        "chunkId": "part-1-025",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 25
+      },
+      {
+        "chunkId": "part-1-026",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 26
+      },
+      {
+        "chunkId": "part-1-027",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 27
+      },
+      {
+        "chunkId": "part-1-028",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 28
+      },
+      {
+        "chunkId": "part-1-029",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 29
+      },
+      {
+        "chunkId": "part-1-022",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 22
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "castel"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 6,
+    "partId": "part-1",
+    "sceneId": "p1-ward-prep",
+    "sceneIds": [
+      "p1-ward-prep"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-1-024",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 24
+      },
+      {
+        "chunkId": "part-1-025",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 25
+      },
+      {
+        "chunkId": "part-1-026",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 26
+      },
+      {
+        "chunkId": "part-1-027",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 27
+      },
+      {
+        "chunkId": "part-1-028",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 28
+      },
+      {
+        "chunkId": "part-1-029",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 29
+      },
+      {
+        "chunkId": "part-1-022",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 22
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "castel"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 7,
+    "partId": "part-1",
+    "sceneId": "p1-townhall",
+    "sceneIds": [
+      "p1-townhall"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-1-030",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 30
+      },
+      {
+        "chunkId": "part-1-031",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 31
+      },
+      {
+        "chunkId": "part-1-032",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 32
+      },
+      {
+        "chunkId": "part-1-033",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 33
+      },
+      {
+        "chunkId": "part-1-034",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 34
+      },
+      {
+        "chunkId": "part-1-035",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 35
+      }
+    ],
+    "npcIds": [
+      "grand"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 8,
+    "partId": "part-1",
+    "sceneId": "p1-public-briefing",
+    "sceneIds": [
+      "p1-public-briefing"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-1-030",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 30
+      },
+      {
+        "chunkId": "part-1-031",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 31
+      },
+      {
+        "chunkId": "part-1-032",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 32
+      },
+      {
+        "chunkId": "part-1-033",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 33
+      },
+      {
+        "chunkId": "part-1-034",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 34
+      },
+      {
+        "chunkId": "part-1-035",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 35
+      }
+    ],
+    "npcIds": [
+      "grand"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 9,
+    "partId": "part-1",
+    "sceneId": "p1-decree",
+    "sceneIds": [
+      "p1-decree"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-1-036",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 36
+      },
+      {
+        "chunkId": "part-1-037",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 37
+      },
+      {
+        "chunkId": "part-1-038",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 38
+      },
+      {
+        "chunkId": "part-1-039",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 39
+      },
+      {
+        "chunkId": "part-1-040",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 40
+      },
+      {
+        "chunkId": "part-1-041",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 41
+      }
+    ],
+    "npcIds": [
+      "grand",
+      "rieux"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 10,
+    "partId": "part-1",
+    "sceneId": "p1-first-night",
+    "sceneIds": [
+      "p1-first-night"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-1-036",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 36
+      },
+      {
+        "chunkId": "part-1-037",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 37
+      },
+      {
+        "chunkId": "part-1-038",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 38
+      },
+      {
+        "chunkId": "part-1-039",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 39
+      },
+      {
+        "chunkId": "part-1-040",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 40
+      },
+      {
+        "chunkId": "part-1-041",
+        "partId": "part-1",
+        "source": "EPUB/xhtml/Section0005.xhtml",
+        "chunkIndex": 41
+      }
+    ],
+    "npcIds": [
+      "rieux"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 11,
+    "partId": "part-2",
+    "sceneId": "p2-gates",
+    "sceneIds": [
+      "p2-gates"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-2-000",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 0
+      },
+      {
+        "chunkId": "part-2-001",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 1
+      },
+      {
+        "chunkId": "part-2-002",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 2
+      },
+      {
+        "chunkId": "part-2-003",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 3
+      },
+      {
+        "chunkId": "part-2-004",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 4
+      },
+      {
+        "chunkId": "part-2-005",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 5
+      },
+      {
+        "chunkId": "part-2-006",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 6
+      },
+      {
+        "chunkId": "part-2-007",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 7
+      },
+      {
+        "chunkId": "part-2-008",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 8
+      },
+      {
+        "chunkId": "part-2-009",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 9
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "rambert",
+      "grand"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 12,
+    "partId": "part-2",
+    "sceneId": "p2-backchannel",
+    "sceneIds": [
+      "p2-backchannel"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-2-000",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 0
+      },
+      {
+        "chunkId": "part-2-001",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 1
+      },
+      {
+        "chunkId": "part-2-002",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 2
+      },
+      {
+        "chunkId": "part-2-003",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 3
+      },
+      {
+        "chunkId": "part-2-004",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 4
+      },
+      {
+        "chunkId": "part-2-005",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 5
+      },
+      {
+        "chunkId": "part-2-006",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 6
+      },
+      {
+        "chunkId": "part-2-007",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 7
+      },
+      {
+        "chunkId": "part-2-008",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 8
+      },
+      {
+        "chunkId": "part-2-009",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 9
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "rambert",
+      "grand"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 13,
+    "partId": "part-2",
+    "sceneId": "p2-letter",
+    "sceneIds": [
+      "p2-letter"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-2-010",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 10
+      },
+      {
+        "chunkId": "part-2-011",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 11
+      },
+      {
+        "chunkId": "part-2-012",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 12
+      },
+      {
+        "chunkId": "part-2-013",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 13
+      },
+      {
+        "chunkId": "part-2-014",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 14
+      },
+      {
+        "chunkId": "part-2-015",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 15
+      },
+      {
+        "chunkId": "part-2-016",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 16
+      },
+      {
+        "chunkId": "part-2-017",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 17
+      },
+      {
+        "chunkId": "part-2-018",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 18
+      },
+      {
+        "chunkId": "part-2-004",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 4
+      }
+    ],
+    "npcIds": [
+      "rambert"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 14,
+    "partId": "part-2",
+    "sceneId": "p2-inside",
+    "sceneIds": [
+      "p2-inside"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-2-019",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 19
+      },
+      {
+        "chunkId": "part-2-020",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 20
+      },
+      {
+        "chunkId": "part-2-021",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 21
+      },
+      {
+        "chunkId": "part-2-022",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 22
+      },
+      {
+        "chunkId": "part-2-023",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 23
+      },
+      {
+        "chunkId": "part-2-024",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 24
+      },
+      {
+        "chunkId": "part-2-025",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 25
+      },
+      {
+        "chunkId": "part-2-026",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 26
+      },
+      {
+        "chunkId": "part-2-027",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 27
+      },
+      {
+        "chunkId": "part-2-028",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 28
+      },
+      {
+        "chunkId": "part-2-012",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 12
+      }
+    ],
+    "npcIds": [
+      "rambert",
+      "rieux"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 15,
+    "partId": "part-2",
+    "sceneId": "p2-ward-admission",
+    "sceneIds": [
+      "p2-ward-admission"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-2-019",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 19
+      },
+      {
+        "chunkId": "part-2-020",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 20
+      },
+      {
+        "chunkId": "part-2-021",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 21
+      },
+      {
+        "chunkId": "part-2-022",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 22
+      },
+      {
+        "chunkId": "part-2-023",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 23
+      },
+      {
+        "chunkId": "part-2-024",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 24
+      },
+      {
+        "chunkId": "part-2-025",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 25
+      },
+      {
+        "chunkId": "part-2-026",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 26
+      },
+      {
+        "chunkId": "part-2-027",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 27
+      },
+      {
+        "chunkId": "part-2-028",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 28
+      },
+      {
+        "chunkId": "part-2-012",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 12
+      }
+    ],
+    "npcIds": [
+      "rieux"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 16,
+    "partId": "part-2",
+    "sceneId": "p2-ward",
+    "sceneIds": [
+      "p2-ward"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-2-029",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 29
+      },
+      {
+        "chunkId": "part-2-030",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 30
+      },
+      {
+        "chunkId": "part-2-031",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 31
+      },
+      {
+        "chunkId": "part-2-032",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 32
+      },
+      {
+        "chunkId": "part-2-033",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 33
+      },
+      {
+        "chunkId": "part-2-034",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 34
+      },
+      {
+        "chunkId": "part-2-035",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 35
+      },
+      {
+        "chunkId": "part-2-036",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 36
+      },
+      {
+        "chunkId": "part-2-037",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 37
+      },
+      {
+        "chunkId": "part-2-038",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 38
+      },
+      {
+        "chunkId": "part-2-014",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 14
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "tarrou",
+      "castel"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 17,
+    "partId": "part-2",
+    "sceneId": "p2-ration",
+    "sceneIds": [
+      "p2-ration"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-2-039",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 39
+      },
+      {
+        "chunkId": "part-2-040",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 40
+      },
+      {
+        "chunkId": "part-2-041",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 41
+      },
+      {
+        "chunkId": "part-2-042",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 42
+      },
+      {
+        "chunkId": "part-2-043",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 43
+      },
+      {
+        "chunkId": "part-2-044",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 44
+      },
+      {
+        "chunkId": "part-2-045",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 45
+      },
+      {
+        "chunkId": "part-2-046",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 46
+      },
+      {
+        "chunkId": "part-2-047",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 47
+      },
+      {
+        "chunkId": "part-2-048",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 48
+      },
+      {
+        "chunkId": "part-2-008",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 8
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "grand",
+      "tarrou"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 18,
+    "partId": "part-2",
+    "sceneId": "p2-stadium",
+    "sceneIds": [
+      "p2-stadium"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-2-049",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 49
+      },
+      {
+        "chunkId": "part-2-050",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 50
+      },
+      {
+        "chunkId": "part-2-051",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 51
+      },
+      {
+        "chunkId": "part-2-052",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 52
+      },
+      {
+        "chunkId": "part-2-053",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 53
+      },
+      {
+        "chunkId": "part-2-054",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 54
+      },
+      {
+        "chunkId": "part-2-055",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 55
+      },
+      {
+        "chunkId": "part-2-056",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 56
+      },
+      {
+        "chunkId": "part-2-057",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 57
+      },
+      {
+        "chunkId": "part-2-015",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 15
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "tarrou"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 19,
+    "partId": "part-2",
+    "sceneId": "p2-radio",
+    "sceneIds": [
+      "p2-radio"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-2-058",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 58
+      },
+      {
+        "chunkId": "part-2-059",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 59
+      },
+      {
+        "chunkId": "part-2-060",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 60
+      },
+      {
+        "chunkId": "part-2-061",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 61
+      },
+      {
+        "chunkId": "part-2-062",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 62
+      },
+      {
+        "chunkId": "part-2-063",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 63
+      },
+      {
+        "chunkId": "part-2-064",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 64
+      },
+      {
+        "chunkId": "part-2-065",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 65
+      },
+      {
+        "chunkId": "part-2-066",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 66
+      },
+      {
+        "chunkId": "part-2-067",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 67
+      },
+      {
+        "chunkId": "part-2-048",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 48
+      }
+    ],
+    "npcIds": [
+      "grand",
+      "rambert"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 20,
+    "partId": "part-2",
+    "sceneId": "p2-lockdown-routine",
+    "sceneIds": [
+      "p2-lockdown-routine"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-2-058",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 58
+      },
+      {
+        "chunkId": "part-2-059",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 59
+      },
+      {
+        "chunkId": "part-2-060",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 60
+      },
+      {
+        "chunkId": "part-2-061",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 61
+      },
+      {
+        "chunkId": "part-2-062",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 62
+      },
+      {
+        "chunkId": "part-2-063",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 63
+      },
+      {
+        "chunkId": "part-2-064",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 64
+      },
+      {
+        "chunkId": "part-2-065",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 65
+      },
+      {
+        "chunkId": "part-2-066",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 66
+      },
+      {
+        "chunkId": "part-2-067",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 67
+      },
+      {
+        "chunkId": "part-2-048",
+        "partId": "part-2",
+        "source": "EPUB/xhtml/Section0001.xhtml",
+        "chunkIndex": 48
+      }
+    ],
+    "npcIds": [
+      "rambert",
+      "grand"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 21,
+    "partId": "part-3",
+    "sceneId": "p3-summer",
+    "sceneIds": [
+      "p3-summer"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-3-000",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 0
+      },
+      {
+        "chunkId": "part-3-001",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 1
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "grand"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 22,
+    "partId": "part-3",
+    "sceneId": "p3-night",
+    "sceneIds": [
+      "p3-night"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-3-002",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 2
+      },
+      {
+        "chunkId": "part-3-003",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 3
+      },
+      {
+        "chunkId": "part-3-004",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 4
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "tarrou",
+      "castel"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 23,
+    "partId": "part-3",
+    "sceneId": "p3-dispatch",
+    "sceneIds": [
+      "p3-dispatch"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-3-004",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 4
+      },
+      {
+        "chunkId": "part-3-005",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 5
+      },
+      {
+        "chunkId": "part-3-008",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 8
+      }
+    ],
+    "npcIds": [
+      "tarrou",
+      "grand"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 24,
+    "partId": "part-3",
+    "sceneId": "p3-grand",
+    "sceneIds": [
+      "p3-grand"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-3-006",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 6
+      },
+      {
+        "chunkId": "part-3-007",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 7
+      },
+      {
+        "chunkId": "part-3-000",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 0
+      }
+    ],
+    "npcIds": [
+      "grand"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 25,
+    "partId": "part-3",
+    "sceneId": "p3-priority",
+    "sceneIds": [
+      "p3-priority"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-3-008",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 8
+      },
+      {
+        "chunkId": "part-3-009",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 9
+      },
+      {
+        "chunkId": "part-3-000",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 0
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "grand",
+      "tarrou"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 26,
+    "partId": "part-3",
+    "sceneId": "p3-volunteers",
+    "sceneIds": [
+      "p3-volunteers"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-3-010",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 10
+      },
+      {
+        "chunkId": "part-3-011",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 11
+      },
+      {
+        "chunkId": "part-3-007",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 7
+      }
+    ],
+    "npcIds": [
+      "tarrou",
+      "rieux"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 27,
+    "partId": "part-3",
+    "sceneId": "p3-volunteer-assembly",
+    "sceneIds": [
+      "p3-volunteer-assembly"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-3-010",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 10
+      },
+      {
+        "chunkId": "part-3-011",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 11
+      },
+      {
+        "chunkId": "part-3-007",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 7
+      }
+    ],
+    "npcIds": [
+      "tarrou",
+      "rieux"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 28,
+    "partId": "part-3",
+    "sceneId": "p3-night-route",
+    "sceneIds": [
+      "p3-night-route"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-3-010",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 10
+      },
+      {
+        "chunkId": "part-3-011",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 11
+      },
+      {
+        "chunkId": "part-3-007",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 7
+      }
+    ],
+    "npcIds": [
+      "tarrou"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 29,
+    "partId": "part-3",
+    "sceneId": "p3-quarantine",
+    "sceneIds": [
+      "p3-quarantine"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-3-012",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 12
+      },
+      {
+        "chunkId": "part-3-013",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 13
+      },
+      {
+        "chunkId": "part-3-000",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 0
+      }
+    ],
+    "npcIds": [
+      "tarrou",
+      "castel"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 30,
+    "partId": "part-3",
+    "sceneId": "p3-boundary-settlement",
+    "sceneIds": [
+      "p3-boundary-settlement"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-3-012",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 12
+      },
+      {
+        "chunkId": "part-3-013",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 13
+      },
+      {
+        "chunkId": "part-3-000",
+        "partId": "part-3",
+        "source": "EPUB/xhtml/Section0002.xhtml",
+        "chunkIndex": 0
+      }
+    ],
+    "npcIds": [
+      "tarrou",
+      "rieux"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 31,
+    "partId": "part-4",
+    "sceneId": "p4-panel",
+    "sceneIds": [
+      "p4-panel"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-4-000",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 0
+      },
+      {
+        "chunkId": "part-4-001",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 1
+      },
+      {
+        "chunkId": "part-4-002",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 2
+      },
+      {
+        "chunkId": "part-4-003",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 3
+      },
+      {
+        "chunkId": "part-4-004",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 4
+      },
+      {
+        "chunkId": "part-4-005",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 5
+      },
+      {
+        "chunkId": "part-4-006",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 6
+      },
+      {
+        "chunkId": "part-4-007",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 7
+      },
+      {
+        "chunkId": "part-4-015",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 15
+      }
+    ],
+    "npcIds": [
+      "otton",
+      "rieux",
+      "castel",
+      "paneloux"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 32,
+    "partId": "part-4",
+    "sceneId": "p4-pain",
+    "sceneIds": [
+      "p4-pain"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-4-008",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 8
+      },
+      {
+        "chunkId": "part-4-009",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 9
+      },
+      {
+        "chunkId": "part-4-010",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 10
+      },
+      {
+        "chunkId": "part-4-011",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 11
+      },
+      {
+        "chunkId": "part-4-012",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 12
+      },
+      {
+        "chunkId": "part-4-013",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 13
+      },
+      {
+        "chunkId": "part-4-014",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 14
+      },
+      {
+        "chunkId": "part-4-015",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 15
+      }
+    ],
+    "npcIds": [
+      "otton",
+      "rieux",
+      "castel"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 33,
+    "partId": "part-4",
+    "sceneId": "p4-otton-hearing",
+    "sceneIds": [
+      "p4-otton-hearing"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-4-008",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 8
+      },
+      {
+        "chunkId": "part-4-009",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 9
+      },
+      {
+        "chunkId": "part-4-010",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 10
+      },
+      {
+        "chunkId": "part-4-011",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 11
+      },
+      {
+        "chunkId": "part-4-012",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 12
+      },
+      {
+        "chunkId": "part-4-013",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 13
+      },
+      {
+        "chunkId": "part-4-014",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 14
+      },
+      {
+        "chunkId": "part-4-015",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 15
+      }
+    ],
+    "npcIds": [
+      "otton",
+      "rieux"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 34,
+    "partId": "part-4",
+    "sceneId": "p4-tarrou",
+    "sceneIds": [
+      "p4-tarrou"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-4-016",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 16
+      },
+      {
+        "chunkId": "part-4-017",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 17
+      },
+      {
+        "chunkId": "part-4-018",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 18
+      },
+      {
+        "chunkId": "part-4-019",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 19
+      },
+      {
+        "chunkId": "part-4-020",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 20
+      },
+      {
+        "chunkId": "part-4-021",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 21
+      },
+      {
+        "chunkId": "part-4-022",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 22
+      },
+      {
+        "chunkId": "part-4-023",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 23
+      },
+      {
+        "chunkId": "part-4-038",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 38
+      }
+    ],
+    "npcIds": [
+      "tarrou",
+      "rieux"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 35,
+    "partId": "part-4",
+    "sceneId": "p4-lantern",
+    "sceneIds": [
+      "p4-lantern"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-4-024",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 24
+      },
+      {
+        "chunkId": "part-4-025",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 25
+      },
+      {
+        "chunkId": "part-4-026",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 26
+      },
+      {
+        "chunkId": "part-4-027",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 27
+      },
+      {
+        "chunkId": "part-4-028",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 28
+      },
+      {
+        "chunkId": "part-4-029",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 29
+      },
+      {
+        "chunkId": "part-4-030",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 30
+      },
+      {
+        "chunkId": "part-4-031",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 31
+      },
+      {
+        "chunkId": "part-4-032",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 32
+      },
+      {
+        "chunkId": "part-4-033",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 33
+      }
+    ],
+    "npcIds": [
+      "tarrou",
+      "grand"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 36,
+    "partId": "part-4",
+    "sceneId": "p4-belief",
+    "sceneIds": [
+      "p4-belief"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-4-033",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 33
+      },
+      {
+        "chunkId": "part-4-034",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 34
+      },
+      {
+        "chunkId": "part-4-035",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 35
+      },
+      {
+        "chunkId": "part-4-036",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 36
+      },
+      {
+        "chunkId": "part-4-037",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 37
+      },
+      {
+        "chunkId": "part-4-038",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 38
+      },
+      {
+        "chunkId": "part-4-039",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 39
+      },
+      {
+        "chunkId": "part-4-040",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 40
+      },
+      {
+        "chunkId": "part-4-023",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 23
+      }
+    ],
+    "npcIds": [
+      "paneloux",
+      "rieux"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 37,
+    "partId": "part-4",
+    "sceneId": "p4-public-hearing",
+    "sceneIds": [
+      "p4-public-hearing"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-4-033",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 33
+      },
+      {
+        "chunkId": "part-4-034",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 34
+      },
+      {
+        "chunkId": "part-4-035",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 35
+      },
+      {
+        "chunkId": "part-4-036",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 36
+      },
+      {
+        "chunkId": "part-4-037",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 37
+      },
+      {
+        "chunkId": "part-4-038",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 38
+      },
+      {
+        "chunkId": "part-4-039",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 39
+      },
+      {
+        "chunkId": "part-4-040",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 40
+      },
+      {
+        "chunkId": "part-4-023",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 23
+      }
+    ],
+    "npcIds": [
+      "paneloux",
+      "grand"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 38,
+    "partId": "part-4",
+    "sceneId": "p4-night",
+    "sceneIds": [
+      "p4-night"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-4-041",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 41
+      },
+      {
+        "chunkId": "part-4-042",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 42
+      },
+      {
+        "chunkId": "part-4-043",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 43
+      },
+      {
+        "chunkId": "part-4-044",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 44
+      },
+      {
+        "chunkId": "part-4-045",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 45
+      },
+      {
+        "chunkId": "part-4-046",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 46
+      },
+      {
+        "chunkId": "part-4-047",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 47
+      },
+      {
+        "chunkId": "part-4-048",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 48
+      },
+      {
+        "chunkId": "part-4-000",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 0
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "tarrou",
+      "castel"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 39,
+    "partId": "part-4",
+    "sceneId": "p4-messages",
+    "sceneIds": [
+      "p4-messages"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-4-049",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 49
+      },
+      {
+        "chunkId": "part-4-050",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 50
+      },
+      {
+        "chunkId": "part-4-051",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 51
+      },
+      {
+        "chunkId": "part-4-052",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 52
+      },
+      {
+        "chunkId": "part-4-053",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 53
+      },
+      {
+        "chunkId": "part-4-054",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 54
+      },
+      {
+        "chunkId": "part-4-055",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 55
+      },
+      {
+        "chunkId": "part-4-056",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 56
+      },
+      {
+        "chunkId": "part-4-000",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 0
+      }
+    ],
+    "npcIds": [
+      "cottard",
+      "grand",
+      "castel"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 40,
+    "partId": "part-4",
+    "sceneId": "p4-aftershock",
+    "sceneIds": [
+      "p4-aftershock"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-4-049",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 49
+      },
+      {
+        "chunkId": "part-4-050",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 50
+      },
+      {
+        "chunkId": "part-4-051",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 51
+      },
+      {
+        "chunkId": "part-4-052",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 52
+      },
+      {
+        "chunkId": "part-4-053",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 53
+      },
+      {
+        "chunkId": "part-4-054",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 54
+      },
+      {
+        "chunkId": "part-4-055",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 55
+      },
+      {
+        "chunkId": "part-4-056",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 56
+      },
+      {
+        "chunkId": "part-4-000",
+        "partId": "part-4",
+        "source": "EPUB/xhtml/Section0003.xhtml",
+        "chunkIndex": 0
+      }
+    ],
+    "npcIds": [
+      "paneloux",
+      "rieux"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 41,
+    "partId": "part-5",
+    "sceneId": "p5-recede",
+    "sceneIds": [
+      "p5-recede"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-5-000",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 0
+      },
+      {
+        "chunkId": "part-5-001",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 1
+      },
+      {
+        "chunkId": "part-5-002",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 2
+      },
+      {
+        "chunkId": "part-5-003",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 3
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "castel"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 42,
+    "partId": "part-5",
+    "sceneId": "p5-return",
+    "sceneIds": [
+      "p5-return"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-5-004",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 4
+      },
+      {
+        "chunkId": "part-5-005",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 5
+      },
+      {
+        "chunkId": "part-5-006",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 6
+      },
+      {
+        "chunkId": "part-5-007",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 7
+      },
+      {
+        "chunkId": "part-5-008",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 8
+      },
+      {
+        "chunkId": "part-5-017",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 17
+      }
+    ],
+    "npcIds": [
+      "rambert",
+      "grand"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 43,
+    "partId": "part-5",
+    "sceneId": "p5-family-return",
+    "sceneIds": [
+      "p5-family-return"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-5-004",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 4
+      },
+      {
+        "chunkId": "part-5-005",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 5
+      },
+      {
+        "chunkId": "part-5-006",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 6
+      },
+      {
+        "chunkId": "part-5-007",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 7
+      },
+      {
+        "chunkId": "part-5-008",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 8
+      },
+      {
+        "chunkId": "part-5-017",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 17
+      }
+    ],
+    "npcIds": [
+      "grand",
+      "rambert"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 44,
+    "partId": "part-5",
+    "sceneId": "p5-opening",
+    "sceneIds": [
+      "p5-opening"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-5-009",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 9
+      },
+      {
+        "chunkId": "part-5-010",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 10
+      },
+      {
+        "chunkId": "part-5-011",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 11
+      },
+      {
+        "chunkId": "part-5-012",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 12
+      },
+      {
+        "chunkId": "part-5-017",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 17
+      }
+    ],
+    "npcIds": [
+      "rambert",
+      "rieux"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 45,
+    "partId": "part-5",
+    "sceneId": "p5-cleanup",
+    "sceneIds": [
+      "p5-cleanup"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-5-013",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 13
+      },
+      {
+        "chunkId": "part-5-014",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 14
+      },
+      {
+        "chunkId": "part-5-015",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 15
+      },
+      {
+        "chunkId": "part-5-016",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 16
+      },
+      {
+        "chunkId": "part-5-000",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 0
+      }
+    ],
+    "npcIds": [
+      "grand",
+      "tarrou"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 46,
+    "partId": "part-5",
+    "sceneId": "p5-memory",
+    "sceneIds": [
+      "p5-memory"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-5-017",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 17
+      },
+      {
+        "chunkId": "part-5-018",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 18
+      },
+      {
+        "chunkId": "part-5-019",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 19
+      },
+      {
+        "chunkId": "part-5-020",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 20
+      },
+      {
+        "chunkId": "part-5-001",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 1
+      }
+    ],
+    "npcIds": [
+      "grand",
+      "tarrou"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 47,
+    "partId": "part-5",
+    "sceneId": "p5-after",
+    "sceneIds": [
+      "p5-after"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-5-021",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 21
+      },
+      {
+        "chunkId": "part-5-022",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 22
+      },
+      {
+        "chunkId": "part-5-023",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 23
+      },
+      {
+        "chunkId": "part-5-024",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 24
+      },
+      {
+        "chunkId": "part-5-025",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 25
+      },
+      {
+        "chunkId": "part-5-004",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 4
+      }
+    ],
+    "npcIds": [
+      "tarrou",
+      "rieux",
+      "cottard"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 48,
+    "partId": "part-5",
+    "sceneId": "p5-oversight",
+    "sceneIds": [
+      "p5-oversight"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-5-021",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 21
+      },
+      {
+        "chunkId": "part-5-022",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 22
+      },
+      {
+        "chunkId": "part-5-023",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 23
+      },
+      {
+        "chunkId": "part-5-024",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 24
+      },
+      {
+        "chunkId": "part-5-025",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 25
+      },
+      {
+        "chunkId": "part-5-004",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 4
+      }
+    ],
+    "npcIds": [
+      "grand",
+      "castel"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 49,
+    "partId": "part-5",
+    "sceneId": "p5-final-ledger",
+    "sceneIds": [
+      "p5-final-ledger"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-5-021",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 21
+      },
+      {
+        "chunkId": "part-5-022",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 22
+      },
+      {
+        "chunkId": "part-5-023",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 23
+      },
+      {
+        "chunkId": "part-5-024",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 24
+      },
+      {
+        "chunkId": "part-5-025",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 25
+      },
+      {
+        "chunkId": "part-5-004",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 4
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "grand",
+      "castel"
+    ],
+    "requiresChoice": true
+  },
+  {
+    "day": 50,
+    "partId": "part-5",
+    "sceneId": "p5-epilogue",
+    "sceneIds": [
+      "p5-epilogue"
+    ],
+    "sourceRefs": [
+      {
+        "chunkId": "part-5-026",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 26
+      },
+      {
+        "chunkId": "part-5-027",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 27
+      },
+      {
+        "chunkId": "part-5-028",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 28
+      },
+      {
+        "chunkId": "part-5-029",
+        "partId": "part-5",
+        "source": "EPUB/xhtml/Section0004.xhtml",
+        "chunkIndex": 29
+      }
+    ],
+    "npcIds": [
+      "rieux",
+      "grand",
+      "otton",
+      "castel"
+    ],
+    "requiresChoice": true
+  }
+]
